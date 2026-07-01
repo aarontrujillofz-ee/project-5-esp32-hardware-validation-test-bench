@@ -1,0 +1,14 @@
+DHT11 ONLY TEST
+Wiring: VCC=3V3, DATA=GPIO4, GND=GND
+10k pull-up between VCC and DATA
+Reading every 2 seconds...
+
+Temp C: 30.10 | Humidity %: 45.00
+PASS: DHT11 reading received.
+Temp C: 30.90 | Humidity %: 45.00
+PASS: DHT11 reading received.
+Temp C: 31.50 | Humidity %: 69.00
+PASS: DHT11 reading received.
+
+Result: PASS
+Note: Initial startup reading of 0.50 C / 0.00% was ignored as startup garbage.

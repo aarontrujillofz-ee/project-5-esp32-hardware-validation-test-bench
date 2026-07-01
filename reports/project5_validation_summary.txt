@@ -1,0 +1,25 @@
+Project 5 ESP32 Hardware Validation Test Bench - Analysis Summary
+========================================================================
+Input file: data/esp32_sensor_log.csv
+Rows analyzed: 150
+
+Numeric summary:
+           temp_c  humidity_pct    light_adc      motion
+count  150.000000     150.00000   150.000000  150.000000
+mean    30.275333      40.80000  2904.246667    0.020000
+std      0.522248       0.40134    49.738098    0.140469
+min     29.000000      40.00000  2432.000000    0.000000
+25%     30.000000      41.00000  2896.000000    0.000000
+50%     30.300000      41.00000  2910.500000    0.000000
+75%     30.700000      41.00000  2928.000000    0.000000
+max     30.900000      41.00000  2966.000000    1.000000
+
+Status counts:
+{'WARN': 150}
+
+Acceptance checks:
+- At least 6 sample rows available: PASS
+- No NaN rows after cleaning: PASS
+- Humidity within 0-100%: PASS
+- Light ADC changed across log: PASS
+- Motion contains 0 or 1 values: PASS

@@ -1,0 +1,7 @@
+time_ms,temp_c,humidity_pct,light_adc,motion,status
+3059,29.00,42.00,3139,1,WARN
+5084,29.90,42.00,3127,0,WARN
+7109,29.40,43.00,3136,0,WARN
+
+Result: PASS
+WARN is expected because TEMP_WARN_C = 29.0 and room temperature was around 29 C.

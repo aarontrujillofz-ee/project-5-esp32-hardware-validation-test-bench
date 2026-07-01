@@ -1,0 +1,12 @@
+LDR / PHOTORESISTOR ONLY TEST
+Wiring: 3V3 -> LDR -> ADC node -> 10k -> GND
+ADC node connected to P34 / GPIO34
+
+Light ADC: 2559 | Voltage: 2.062 V
+Light ADC: 1023 | Voltage: 0.824 V
+Light ADC: 926 | Voltage: 0.746 V
+Light ADC: 2847 | Voltage: 2.294 V
+Light ADC: 2865 | Voltage: 2.309 V
+
+Result: PASS
+ADC changed by roughly 1900+ counts when light condition changed.

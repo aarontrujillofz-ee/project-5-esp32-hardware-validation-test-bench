@@ -1,0 +1,31 @@
+Python Logger + Analysis Evidence
+=================================
+
+Logger command:
+python scripts\serial_logger.py
+
+Logger result:
+- Saved serial telemetry to data\esp32_sensor_log.csv
+- Captured valid CSV rows from ESP32 final firmware
+- ESP32 boot text was printed to console but filtered from CSV
+
+Analysis command:
+python scripts\analyze_log.py
+
+Analysis result:
+- Rows analyzed: 150
+- Status counts: {'WARN': 150}
+- At least 6 sample rows available: PASS
+- No NaN rows after cleaning: PASS
+- Humidity within 0-100%: PASS
+- Light ADC changed across log: PASS
+- Motion contains only 0 or 1 values: PASS
+
+Generated files:
+- reports/project5_validation_report.pdf
+- reports/temperature_validation_plot.png
+- reports/light_adc_validation_plot.png
+- reports/project5_validation_summary.txt
+
+Note:
+WARN was expected for this run because TEMP_WARN_C is set to 29.0 C and the recorded room temperature stayed between 29.0 C and 30.9 C.

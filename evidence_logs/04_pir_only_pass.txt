@@ -1,0 +1,14 @@
+PIR MOTION SENSOR ONLY TEST
+PIR OUT connected to GPIO27 / P27
+Wait 30-60 seconds for PIR warm-up.
+
+Motion: 0
+Motion: 0
+Motion: 1
+Motion: 1
+Motion: 0
+Motion: 0
+Motion: 1
+
+Result: PASS
+PIR output changed between 0 and 1.

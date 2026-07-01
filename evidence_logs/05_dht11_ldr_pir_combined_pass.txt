@@ -1,0 +1,13 @@
+DHT11 + LDR + PIR COMBINED TEST
+DHT11 DATA = GPIO4 / P4
+LDR ADC node = GPIO34 / P34
+PIR OUT = GPIO27 / P27
+
+Temp C: 29.40 | Humidity %: 43.00 | Light ADC: 3165 | Light Voltage: 2.551 V | Motion: 1
+PASS: DHT11, LDR, and PIR readings received.
+Temp C: 29.30 | Humidity %: 43.00 | Light ADC: 3147 | Light Voltage: 2.536 V | Motion: 0
+PASS: DHT11, LDR, and PIR readings received.
+Temp C: 29.20 | Humidity %: 43.00 | Light ADC: 3139 | Light Voltage: 2.530 V | Motion: 1
+PASS: DHT11, LDR, and PIR readings received.
+
+Result: PASS

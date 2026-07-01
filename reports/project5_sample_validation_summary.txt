@@ -1,0 +1,12 @@
+Project 5 Sample Analysis Summary
+=================================
+
+Rows analyzed: 10
+Temperature range: 28.20 C to 29.90 C
+Humidity range: 42.00% to 44.00%
+Light ADC range: 1423 to 3180
+Motion states observed: [0, 1]
+Status counts: {'WARN': 6, 'PASS': 4}
+
+This sample report uses captured values from the build session.
+Run scripts/serial_logger.py to create a real data/esp32_sensor_log.csv file.

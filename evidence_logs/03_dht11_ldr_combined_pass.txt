@@ -1,0 +1,12 @@
+DHT11 + LDR COMBINED TEST
+DHT11: DATA = GPIO4 / P4
+LDR: ADC node = GPIO34 / P34
+
+Temp C: 28.70 | Humidity %: 44.00 | Light ADC: 3179 | Light Voltage: 2.562 V
+PASS: DHT11 and LDR readings received.
+Temp C: 28.60 | Humidity %: 45.00 | Light ADC: 1469 | Light Voltage: 1.184 V
+PASS: DHT11 and LDR readings received.
+Temp C: 28.40 | Humidity %: 44.00 | Light ADC: 3093 | Light Voltage: 2.493 V
+PASS: DHT11 and LDR readings received.
+
+Result: PASS

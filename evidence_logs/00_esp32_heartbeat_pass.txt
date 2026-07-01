@@ -1,0 +1,7 @@
+ESP32 HEARTBEAT TEST
+Bare ESP32 only. No sensors connected.
+ESP32 running. Time ms = 1009
+ESP32 running. Time ms = 2009
+ESP32 running. Time ms = 3009
+
+Result: PASS
